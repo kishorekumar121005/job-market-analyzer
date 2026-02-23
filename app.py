@@ -19,6 +19,7 @@ st.markdown("""
 <style>
 .block-container {padding-top: 1.5rem;}
 h1 {font-weight:700;}
+header {visibility: visible;}
 </style>
 """, unsafe_allow_html=True)
 
